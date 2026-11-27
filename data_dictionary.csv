@@ -1,0 +1,14 @@
+column,description
+video_id,Identifier for target video
+comment_id,Unique synthetic comment identifier
+user_id,Synthetic pseudonymous user identifier
+timestamp,UTC timestamp of comment
+text,Synthetic comment text
+source_community,Synthetic source-community label
+gold_is_attack,Synthetic binary target label; not human-annotated
+gold_source_community,Synthetic source-community target
+rule_is_attack,Heuristic candidate flag; requires human review
+hate_keyword_rate,Share of comments with at least one lexicon hit
+coordination_phrase_rate,Share of comments containing coordination phrases
+duplicate_text_ratio,Share of comments whose normalized text is duplicated
+peak_detected,Simple daily-volume anomaly indicator

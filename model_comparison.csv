@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,macro_f1,weighted_f1
+Random Forest,1.0,1.0,1.0,1.0,1.0
+Logistic Regression,1.0,1.0,1.0,1.0,1.0
+SVM,1.0,1.0,1.0,1.0,1.0

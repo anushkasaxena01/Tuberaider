@@ -1,0 +1,25 @@
+{
+  "dataset_type": "synthetic educational demo; not real YouTube data",
+  "comments_rows": 6028,
+  "unique_videos_in_comments": 120,
+  "unique_comment_ids": 6028,
+  "unique_users": 54,
+  "duplicate_comment_id_rows": 0,
+  "missing_timestamps": 0,
+  "missing_text_rows": 0,
+  "label_rows": 120,
+  "unmatched_comment_video_ids": 0,
+  "class_distribution": {
+    "0": 60,
+    "1": 60
+  },
+  "source_community_distribution": {
+    "unrelated": 75,
+    "community_A": 15,
+    "community_B": 15,
+    "community_C": 15
+  },
+  "mean_comment_words": 6.800431320504313,
+  "median_comment_words": 7.0,
+  "note": "Synthetic labels and generated comments cannot establish real-world model performance."
+}

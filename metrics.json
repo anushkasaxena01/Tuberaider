@@ -1,0 +1,8 @@
+{
+  "number_of_videos": 120,
+  "number_of_comments": 6028,
+  "best_model_by_macro_f1": "Random Forest",
+  "best_model_macro_f1": 1.0,
+  "outputs_folder": "/mnt/data/tuberaider_extended_full_project/outputs",
+  "warning": "Synthetic demo only; not validated real-world performance."
+}

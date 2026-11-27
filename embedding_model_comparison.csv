@@ -1,0 +1,10 @@
+feature_set,model,accuracy,precision,recall,macro_f1,weighted_f1
+Sentence embeddings only,Logistic Regression,1.0,1.0,1.0,1.0,1.0
+Sentence embeddings only,SVM,1.0,1.0,1.0,1.0,1.0
+Sentence embeddings only,Random Forest,1.0,1.0,1.0,1.0,1.0
+Temporal/coordination baseline,Logistic Regression,1.0,1.0,1.0,1.0,1.0
+Temporal/coordination baseline,SVM,1.0,1.0,1.0,1.0,1.0
+Temporal/coordination baseline,Random Forest,1.0,1.0,1.0,1.0,1.0
+Embeddings + temporal/coordination,Logistic Regression,1.0,1.0,1.0,1.0,1.0
+Embeddings + temporal/coordination,SVM,1.0,1.0,1.0,1.0,1.0
+Embeddings + temporal/coordination,Random Forest,1.0,1.0,1.0,1.0,1.0
